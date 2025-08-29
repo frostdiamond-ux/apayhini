@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>apa yh ini</title>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Halaman Pembuka -->
+    <div id="opening-page">
+        <div class="decoration-top">
+            <div class="decoration-item" style="animation-delay: 0s;"></div>
+            <div class="decoration-item" style="animation-delay: 0.2s;"></div>
+            <div class="decoration-item" style="animation-delay: 0.4s;"></div>
+            <div class="decoration-item" style="animation-delay: 0.6s;"></div>
+            <div class="decoration-item" style="animation-delay: 0.8s;"></div>
+        </div>
+        
+        <p class="subtitle">apa yah yang ada di balik tombol ini?</p>
+        <button class="open-button" onclick="openMainPage()">Coba Klik deh</button>
+        
+        <div class="decoration-bottom">
+            <div class="decoration-item" style="animation-delay: 0.1s;"></div>
+            <div class="decoration-item" style="animation-delay: 0.3s;"></div>
+            <div class="decoration-item" style="animation-delay: 0.5s;"></div>
+            <div class="decoration-item" style="animation-delay: 0.7s;"></div>
+            <div class="decoration-item" style="animation-delay: 0.9s;"></div>
+        </div>
+    </div>
+
+    <!-- Halaman Utama -->
+    <div id="main-page">
+        <div class="container">
+            <h1 class="animated-title">Selamat Ulang Tahun!</h1>
+            <p class="message">semoga diberikan panjang umur dan berkah ya, dimudahkan segala urusannya dan dilimpahkan rezekinya🥰</p>
+        </div>
+    </div>
+
+    <!-- Audio --><audio id="bgMusic" loop>
+    <source src="1.mp3" type="audio/mpeg">
+  </audio>
+  <audio id="clickSound">
+    <source src="2sfx.mp3" type="audio/mpeg">
+  </audio>    
+    <script src="script.js"></script>
+</body>
+</html>
